@@ -1,0 +1,1118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260510122916NS31BM</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>2026051012291615HUFK</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>SdA: elaboración de conectores RJ-45 y videotutorial</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Adrián LLedes</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>SdA del Ciclo de Grado Superior de Automatización y robótica industrial.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1778408939061</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mozmrjke-1yn8hek9p</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>SdA: Construcción de RJ-45 y elaboración de un tutorial.</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>SdA: Construcción de RJ-45 y elaboración de un tutorial.</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>SdA: Construcción de RJ-45 y elaboración de un tutorial.</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mozmrjke-1yn8hek9p</odePageId>
+      <odeBlockId>block-mozlm38m-wpzg6wbdq</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mozmrjke-1yn8hek9p</odePageId>
+          <odeBlockId>block-mozlm38m-wpzg6wbdq</odeBlockId>
+          <odeIdeviceId>idevice-mozlm38m-ro1f0peqk</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<p><img src="{{context_path}}/content/resources/img0.1.png" width="1103" height="735" alt="RJ 45" /></p>]]></htmlView>
+          <jsonProperties><![CDATA[{"textTextarea":"<p><img src=\"{{context_path}}/content/resources/img0.1.png\" width=\"1103\" height=\"735\" alt=\"RJ 45\" /></p>"}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mozmrjki-ki8tpq6xf</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Descripción de la SdA</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Descripción de la SdA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Descripción de la SdA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mozmrjki-ki8tpq6xf</odePageId>
+      <odeBlockId>block-mozlm38n-i8ve4rkqh</odeBlockId>
+      <blockName>SdA: Instalación del cableado de redes</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mozmrjki-ki8tpq6xf</odePageId>
+          <odeBlockId>block-mozlm38n-i8ve4rkqh</odeBlockId>
+          <odeIdeviceId>idevice-mozlm38n-qpymbqcwq</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Etapa educativa:</strong> Ciclo Formativo de Grado Superior</p>
+<p><strong>Grupo:</strong> 1º Automatización y Robótica Industrial</p>
+<p><strong>Módulo:</strong> Informática Industrial</p>
+<p><strong>Agrupamientos:</strong> a lo largo del desarrollo de la situación de aprendizaje se llevarán a cabo diferentes tipos de agrupamientos que se considera que se adaptan a las diferentes tareas y actividades que vamos a realizar. Los agrupamientos serán: gran grupo o grupo-clase, trabajo individual y grupos fijos.</p>
+<p><strong>Temporalización: </strong>lo primero que me gustaría destacar es que las clases del módulo de Sistemas de medida y regulación se dividen en 6h semanales siguiendo la forma 2-2-2, por lo tanto, quiero resaltar que esta situación de aprendizaje se basa en sesiones de 2h. Dicho esto, la situación de aprendizaje tendrá una duración de 8h. </p>
+<p><em>Sesión 1 (2h)</em></p>
+<p>Explicaciones teóricas. Presentamos las herramientas y vemos el procedimiento de montaje.<br />Visualización de tutoriales para analizar visualmente el procedimiento. <br />Analizamos las herramientas del taller y nos vamos familiarizando con el material para saber reconocerlo. </p>
+<p><em>Sesión 2 (2h)</em></p>
+<p>Cada alumno/a realiza un conector RJ-45 macho directo y otro cruzado.<br />Cada alumno/a realiza su propia evaluación usando el tester de cableado y evaluando qué pines funcionan. Si es posible, se repara, si no es posible, el alumno anota los pines que no funcionan y calcula su propia nota. Entrega la calificación al profesor. Se realiza una evaluación por cada latiguillo. </p>
+<p><em>Sesión 3 (2h)</em></p>
+<p>Realizamos una evaluación a través de la tarea kahoot donde evaluamos los conocimientos del tema actual de redes y el conocimiento sobre la actividad de montaje de latiguillos. </p>
+<p><em>Sesión 4 (2h)</em></p>
+<p>Grupalmente el alumnado preparar un video tutorial sobre cómo realizar el conexionado de los conectores RJ-45 macho y hembra. Se presentan ante la clase y se evalúa. </p>
+<p><strong>Productos intermedios y producto final: </strong>cada alumno/a realizará sus propios conector latiguillo RJ.45, una evaluación en kahoot generando su propio análisis y comprensión del tema y un video tutorial sobre el proceso que se debe llevar a cabo. </p>
+<p><strong>Recursos y herramientas tecnológicas (alumnado): </strong>móvil, ordenador, pantalla interactiva del aula. </p>
+<p><strong>Recursos y herramientas tecnológicas (docente): </strong>pantalla interactiva del aula, ordenador, iDoceo, Aulas Virtuales del CIFP. </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mozlm38n-qpymbqcwq","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Etapa educativa:</strong> Ciclo Formativo de Grado Superior</p>\n<p><strong>Grupo:</strong> 1º Automatización y Robótica Industrial</p>\n<p><strong>Módulo:</strong> Informática Industrial</p>\n<p><strong>Agrupamientos:</strong> a lo largo del desarrollo de la situación de aprendizaje se llevarán a cabo diferentes tipos de agrupamientos que se considera que se adaptan a las diferentes tareas y actividades que vamos a realizar. Los agrupamientos serán: gran grupo o grupo-clase, trabajo individual y grupos fijos.</p>\n<p><strong>Temporalización: </strong>lo primero que me gustaría destacar es que las clases del módulo de Sistemas de medida y regulación se dividen en 6h semanales siguiendo la forma 2-2-2, por lo tanto, quiero resaltar que esta situación de aprendizaje se basa en sesiones de 2h. Dicho esto, la situación de aprendizaje tendrá una duración de 8h. </p>\n<p><em>Sesión 1 (2h)</em></p>\n<p>Explicaciones teóricas. Presentamos las herramientas y vemos el procedimiento de montaje.<br />Visualización de tutoriales para analizar visualmente el procedimiento. <br />Analizamos las herramientas del taller y nos vamos familiarizando con el material para saber reconocerlo. </p>\n<p><em>Sesión 2 (2h)</em></p>\n<p>Cada alumno/a realiza un conector RJ-45 macho directo y otro cruzado.<br />Cada alumno/a realiza su propia evaluación usando el tester de cableado y evaluando qué pines funcionan. Si es posible, se repara, si no es posible, el alumno anota los pines que no funcionan y calcula su propia nota. Entrega la calificación al profesor. Se realiza una evaluación por cada latiguillo. </p>\n<p><em>Sesión 3 (2h)</em></p>\n<p>Realizamos una evaluación a través de la tarea kahoot donde evaluamos los conocimientos del tema actual de redes y el conocimiento sobre la actividad de montaje de latiguillos. </p>\n<p><em>Sesión 4 (2h)</em></p>\n<p>Grupalmente el alumnado preparar un video tutorial sobre cómo realizar el conexionado de los conectores RJ-45 macho y hembra. Se presentan ante la clase y se evalúa. </p>\n<p><strong>Productos intermedios y producto final: </strong>cada alumno/a realizará sus propios conector latiguillo RJ.45, una evaluación en kahoot generando su propio análisis y comprensión del tema y un video tutorial sobre el proceso que se debe llevar a cabo. </p>\n<p><strong>Recursos y herramientas tecnológicas (alumnado): </strong>móvil, ordenador, pantalla interactiva del aula. </p>\n<p><strong>Recursos y herramientas tecnológicas (docente): </strong>pantalla interactiva del aula, ordenador, iDoceo, Aulas Virtuales del CIFP. </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mozmrjki-ki8tpq6xf</odePageId>
+      <odeBlockId>block-mozlm38n-oz6ye2fud</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mozmrjki-ki8tpq6xf</odePageId>
+          <odeBlockId>block-mozlm38n-oz6ye2fud</odeBlockId>
+          <odeIdeviceId>idevice-mozlm38n-gd1tj1ksz</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mozmrjki-ki8tpq6xf</odePageId>
+      <odeBlockId>block-mozlm38n-i8kwhj2c1</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mozmrjki-ki8tpq6xf</odePageId>
+          <odeBlockId>block-mozlm38n-i8kwhj2c1</odeBlockId>
+          <odeIdeviceId>idevice-mozlm38n-k818hfgxp</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>2</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mozmrjki-ki8tpq6xf</odePageId>
+      <odeBlockId>block-mozlm38n-anyzou4pp</odeBlockId>
+      <blockName>UDL Content</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>3</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mozmrjki-ki8tpq6xf</odePageId>
+          <odeBlockId>block-mozlm38n-anyzou4pp</odeBlockId>
+          <odeIdeviceId>idevice-mozlm38n-rotbjw7al</odeIdeviceId>
+          <odeIdeviceTypeName>udl-content</odeIdeviceTypeName>
+          <htmlView><![CDATA[]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>3</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mozmrjkn-tglw35vfj</odePageId>
+  <odeParentPageId>page-mozmrjki-ki8tpq6xf</odeParentPageId>
+  <pageName>1. Intención educativa</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>1. Intención educativa</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>1. Intención educativa</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mozmrjkn-tglw35vfj</odePageId>
+      <odeBlockId>block-mozlm38n-615rso9ee</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mozmrjkn-tglw35vfj</odePageId>
+          <odeBlockId>block-mozlm38n-615rso9ee</odeBlockId>
+          <odeIdeviceId>idevice-mozlm38n-zwlijpb7k</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<p><strong>Descripción y justificación</strong></p>
+<p><strong></strong>El objetivo de la situación del aprendizaje es que el alumnado del primer curso del Ciclo de Grado Superior de Automatización y Robótica Industrial sea capaz de adquirir los conceptos y soltura necesaria para la elaboración e instalación de conectores RJ-45 para proveer de internet una instalación de red LAN mediante cable. </p>
+<p>Este es uno de los contenidos más importantes del primer trimestre ya que es una parte que el alumnado realizará, casi con total seguridad, a lo largo de su vida laboral. Empezando desde sus primeras semanas en el ciclo, podemos conseguir que poco a poco, adquieran la soltura y confianza que se necesita para realizar un producto correcto y funcional. </p>
+<p><strong>Relación de la SdA con los ODS </strong></p>
+<p><img src="{{context_path}}/content/resources/Captura_de_pantalla_2024-11-15_a_las_12.35.09.png" alt="" width="138" height="138" /> <img src="{{context_path}}/content/resources/Captura_de_pantalla_2024-11-15_a_las_12.35.16.png" alt="" width="143" height="139" /> <img src="{{context_path}}/content/resources/Captura_de_pantalla_2024-11-15_a_las_12.35.22.png" alt="" width="141" height="140" /> <img src="{{context_path}}/content/resources/Captura_de_pantalla_2024-11-15_a_las_12.35.42.png" alt="" width="140" height="140" /></p>
+<p><strong>Relación de la SdA con los Retos del siglo XXI</strong></p>
+<ul>
+<li>Resolución pacífica de conflictos</li>
+<li>Valoración de la diversidad personal y cultural</li>
+<li>Confianza en el conocimiento como motor de desarrollo</li>
+<li>Respeto al medio ambiente</li>
+</ul>
+<p><strong>Descripción del producto final </strong></p>
+<p>El objetivo de esta SdA es que el/la alumno/a realice, junto con sus compañeros de grupo, un video tutorial donde se muestre y describa el paso a paso exacto que se debe realizar con meticuloso cuidado para construir diferentes tipos de conectores RJ-45 con cable UTP. </p>
+<p>Como producto intermedio, cabe destacar, que el alumno, en individual, también debe realizar sus propios conectores para su evaluación. </p>]]></htmlView>
+          <jsonProperties><![CDATA[{"textTextarea":"<p><strong>Descripción y justificación</strong></p>\n<p><strong></strong>El objetivo de la situación del aprendizaje es que el alumnado del primer curso del Ciclo de Grado Superior de Automatización y Robótica Industrial sea capaz de adquirir los conceptos y soltura necesaria para la elaboración e instalación de conectores RJ-45 para proveer de internet una instalación de red LAN mediante cable. </p>\n<p>Este es uno de los contenidos más importantes del primer trimestre ya que es una parte que el alumnado realizará, casi con total seguridad, a lo largo de su vida laboral. Empezando desde sus primeras semanas en el ciclo, podemos conseguir que poco a poco, adquieran la soltura y confianza que se necesita para realizar un producto correcto y funcional. </p>\n<p><strong>Relación de la SdA con los ODS </strong></p>\n<p><img src=\"{{context_path}}/content/resources/Captura_de_pantalla_2024-11-15_a_las_12.35.09.png\" alt=\"\" width=\"138\" height=\"138\" /> <img src=\"{{context_path}}/content/resources/Captura_de_pantalla_2024-11-15_a_las_12.35.16.png\" alt=\"\" width=\"143\" height=\"139\" /> <img src=\"{{context_path}}/content/resources/Captura_de_pantalla_2024-11-15_a_las_12.35.22.png\" alt=\"\" width=\"141\" height=\"140\" /> <img src=\"{{context_path}}/content/resources/Captura_de_pantalla_2024-11-15_a_las_12.35.42.png\" alt=\"\" width=\"140\" height=\"140\" /></p>\n<p><strong>Relación de la SdA con los Retos del siglo XXI</strong></p>\n<ul>\n<li>Resolución pacífica de conflictos</li>\n<li>Valoración de la diversidad personal y cultural</li>\n<li>Confianza en el conocimiento como motor de desarrollo</li>\n<li>Respeto al medio ambiente</li>\n</ul>\n<p><strong>Descripción del producto final </strong></p>\n<p>El objetivo de esta SdA es que el/la alumno/a realice, junto con sus compañeros de grupo, un video tutorial donde se muestre y describa el paso a paso exacto que se debe realizar con meticuloso cuidado para construir diferentes tipos de conectores RJ-45 con cable UTP. </p>\n<p>Como producto intermedio, cabe destacar, que el alumno, en individual, también debe realizar sus propios conectores para su evaluación. </p>"}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mozmrjko-hte16waqf</odePageId>
+  <odeParentPageId>page-mozmrjki-ki8tpq6xf</odeParentPageId>
+  <pageName>2. Elementos curriculares</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>2. Elementos curriculares</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>2. Elementos curriculares</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mozmrjko-hte16waqf</odePageId>
+      <odeBlockId>block-mozlm38n-ygw3mcsbs</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mozmrjko-hte16waqf</odePageId>
+          <odeBlockId>block-mozlm38n-ygw3mcsbs</odeBlockId>
+          <odeIdeviceId>idevice-mozlm38n-2v4fk69u4</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<p><strong>Competencias</strong></p>
+<p>El perfil profesional del título de Automatización y Robótica Industrial queda determinado por su competencia general, sus competencias profesionales y para la empleabilidad, y por la relación de cualificaciones del y las unidades de competencia del Catálogo Nacional de Estándares de Competencias Profesionales incluidas en el título.</p>
+<p></p>
+<p>- Competencia general. </p>
+<p>La competencia general de este título consiste en configurar instalaciones y sistemas automáticos, de acuerdo con las especificaciones y las prescripciones reglamentarias.</p>
+<p><strong>Objetivos del ciclo que se trabajan en la SdA</strong></p>
+<p>1. Aplicar lenguajes de programación normalizados, utilizando programas informáticos, para elaborar los programas de control. </p>
+<p>5. Ejecutar el montaje de instalaciones automáticas de control e infraestructuras de comunicación, identificando parámetros, aplicando técnicas de montaje, interpretando planos y esquemas, y realizando las pruebas necesarias, para supervisar equipos y elementos asociados.. </p>
+<p>9. Aplicar técnicas de mantenimiento en instalaciones y sistemas automáticos, utilizando instrumentos y herramientas apropiadas, para supervisar y/o mantener instalaciones y equipos asociados.. </p>
+<p><strong>Resultados de Aprendizaje (RA) y criterios de evaluación</strong></p>
+<p>R.A.1 Monta y desarrolla sistemas de medida y regulación, identificando las variables del proceso, estableciendo los requisitos de funcionamiento y seleccionando los sistemas de medida y regulación adecuados conforme a los requerimientos del sistema.</p>
+<p><em>Criterios:</em></p>
+<p>g) Se han establecido parámetros para los controladores de los sistemas de control.</p>
+<p>h) Se ha calibrado y configurado un sistema de visión.</p>
+<p><strong>Contenidos mínimos de la SdA</strong></p>
+<p>Se ha superado al menos la mitad más uno de los criterios de evaluación enunciados en esta SdA. </p>]]></htmlView>
+          <jsonProperties><![CDATA[{"textTextarea":"<p><strong>Competencias</strong></p>\n<p>El perfil profesional del título de Automatización y Robótica Industrial queda determinado por su competencia general, sus competencias profesionales y para la empleabilidad, y por la relación de cualificaciones del y las unidades de competencia del Catálogo Nacional de Estándares de Competencias Profesionales incluidas en el título.</p>\n<p></p>\n<p>- Competencia general. </p>\n<p>La competencia general de este título consiste en configurar instalaciones y sistemas automáticos, de acuerdo con las especificaciones y las prescripciones reglamentarias.</p>\n<p><strong>Objetivos del ciclo que se trabajan en la SdA</strong></p>\n<p>1. Aplicar lenguajes de programación normalizados, utilizando programas informáticos, para elaborar los programas de control. </p>\n<p>5. Ejecutar el montaje de instalaciones automáticas de control e infraestructuras de comunicación, identificando parámetros, aplicando técnicas de montaje, interpretando planos y esquemas, y realizando las pruebas necesarias, para supervisar equipos y elementos asociados.. </p>\n<p>9. Aplicar técnicas de mantenimiento en instalaciones y sistemas automáticos, utilizando instrumentos y herramientas apropiadas, para supervisar y/o mantener instalaciones y equipos asociados.. </p>\n<p><strong>Resultados de Aprendizaje (RA) y criterios de evaluación</strong></p>\n<p>R.A.1 Monta y desarrolla sistemas de medida y regulación, identificando las variables del proceso, estableciendo los requisitos de funcionamiento y seleccionando los sistemas de medida y regulación adecuados conforme a los requerimientos del sistema.</p>\n<p><em>Criterios:</em></p>\n<p>g) Se han establecido parámetros para los controladores de los sistemas de control.</p>\n<p>h) Se ha calibrado y configurado un sistema de visión.</p>\n<p><strong>Contenidos mínimos de la SdA</strong></p>\n<p>Se ha superado al menos la mitad más uno de los criterios de evaluación enunciados en esta SdA. </p>"}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mozmrjkq-8v6f1hwm1</odePageId>
+  <odeParentPageId>page-mozmrjki-ki8tpq6xf</odeParentPageId>
+  <pageName>3. Metodologías activas</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>3. Metodologías activas</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>3. Metodologías activas</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mozmrjkq-8v6f1hwm1</odePageId>
+      <odeBlockId>block-mozlm38n-6vflah5xv</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mozmrjkq-8v6f1hwm1</odePageId>
+          <odeBlockId>block-mozlm38n-6vflah5xv</odeBlockId>
+          <odeIdeviceId>idevice-mozlm38n-52p38wdes</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<p><strong>Metodologías activas empleadas en la SdA y recursos para su aplicación</strong></p>
+<ul>
+<li>Clase tradicional: el docente, empleando la pizarra digital, realiza las explicaciones pertinentes para el desarrollo correcto de la SdA. </li>
+<li>Gamificación: Kahoot y PC/móvil/tablet</li>
+<li>Aprendizaje cooperativo y ABP: el alumnado emplea el material y herramientas técnicas necesarias para realizar el montaje del cableado. En grupos, grabarán el videotutorial usando teléfonos y PCs, así como algún editor de imágenes y vídeo. </li>
+</ul>]]></htmlView>
+          <jsonProperties><![CDATA[{"textTextarea":"<p><strong>Metodologías activas empleadas en la SdA y recursos para su aplicación</strong></p>\n<ul>\n<li>Clase tradicional: el docente, empleando la pizarra digital, realiza las explicaciones pertinentes para el desarrollo correcto de la SdA. </li>\n<li>Gamificación: Kahoot y PC/móvil/tablet</li>\n<li>Aprendizaje cooperativo y ABP: el alumnado emplea el material y herramientas técnicas necesarias para realizar el montaje del cableado. En grupos, grabarán el videotutorial usando teléfonos y PCs, así como algún editor de imágenes y vídeo. </li>\n</ul>"}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mozmrjkr-owcomxovj</odePageId>
+  <odeParentPageId>page-mozmrjki-ki8tpq6xf</odeParentPageId>
+  <pageName>4. Vinculación con los proyectos y programas del centro</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>4. Vinculación con los proyectos y programas del centro</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>4. Vinculación con los proyectos y programas del centro</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mozmrjkr-owcomxovj</odePageId>
+      <odeBlockId>block-mozlm38o-nvd0nraqu</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mozmrjkr-owcomxovj</odePageId>
+          <odeBlockId>block-mozlm38o-nvd0nraqu</odeBlockId>
+          <odeIdeviceId>idevice-mozlm38o-z8qhifgmq</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<p><strong>Plan de igualdad</strong></p>
+<p>Desde el ciclo de Automatización y Robótica Industrial, en todo momento y de manera transversal, se fomenta el plan de igualdad. Actualmente, el número de alumnas en nuestras aulas es muy bajo (tres o cuatro alumnas únicamente por clase) por lo que se fomenta el trabajo cooperativo en grupos mixtos para trabajar todos juntos en igualdad y fomentando este tipo de enseñanzas entre la mujer. </p>]]></htmlView>
+          <jsonProperties><![CDATA[{"textTextarea":"<p><strong>Plan de igualdad</strong></p>\n<p>Desde el ciclo de Automatización y Robótica Industrial, en todo momento y de manera transversal, se fomenta el plan de igualdad. Actualmente, el número de alumnas en nuestras aulas es muy bajo (tres o cuatro alumnas únicamente por clase) por lo que se fomenta el trabajo cooperativo en grupos mixtos para trabajar todos juntos en igualdad y fomentando este tipo de enseñanzas entre la mujer. </p>"}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mozmrjks-reakygs6k</odePageId>
+  <odeParentPageId>page-mozmrjki-ki8tpq6xf</odeParentPageId>
+  <pageName>5. Actividades complementarias y extraescolares</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>5. Actividades complementarias y extraescolares</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>5. Actividades complementarias y extraescolares</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mozmrjks-reakygs6k</odePageId>
+      <odeBlockId>block-mozlm38o-swgprvcyk</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mozmrjks-reakygs6k</odePageId>
+          <odeBlockId>block-mozlm38o-swgprvcyk</odeBlockId>
+          <odeIdeviceId>idevice-mozlm38o-b42hmceif</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<p>No habrá actividades complementarias o extraescolares vinculadas a la SdA. </p>]]></htmlView>
+          <jsonProperties><![CDATA[{"textTextarea":"<p>No habrá actividades complementarias o extraescolares vinculadas a la SdA. </p>"}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mozmrjkt-chhvonsyc</odePageId>
+  <odeParentPageId>page-mozmrjki-ki8tpq6xf</odeParentPageId>
+  <pageName>6. Atribución y fichero descargable.</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>6. Atribución y fichero descargable.</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>6. Atribución y fichero descargable.</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mozmrjkt-chhvonsyc</odePageId>
+      <odeBlockId>block-mozlm38o-fe7r1031j</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mozmrjkt-chhvonsyc</odePageId>
+          <odeBlockId>block-mozlm38o-fe7r1031j</odeBlockId>
+          <odeIdeviceId>idevice-mozlm38o-lavugz0y1</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<p><img src="{{context_path}}/content/resources/img0.png" width="1133" height="128" alt="Licencia CC" /></p>
+<p>Enlace que permita la descarga de la situación de aprendizaje en formato .elp</p>
+<p></p>]]></htmlView>
+          <jsonProperties><![CDATA[{"textTextarea":"<p><img src=\"{{context_path}}/content/resources/img0.png\" width=\"1133\" height=\"128\" alt=\"Licencia CC\" /></p>\n<p>Enlace que permita la descarga de la situación de aprendizaje en formato .elp</p>\n<p></p>"}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mozmrjkt-chhvonsyc</odePageId>
+      <odeBlockId>block-mozlm38o-bgzopmmh2</odeBlockId>
+      <blockName>Descargar archivo fuente</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mozmrjkt-chhvonsyc</odePageId>
+          <odeBlockId>block-mozlm38o-bgzopmmh2</odeBlockId>
+          <odeIdeviceId>idevice-mozlm38o-qh9601wsr</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table"><caption>Información general sobre este recurso educativo</caption>
+<tbody>
+<tr>
+<th>Título</th>
+<td>SdA: elaboración de conectores RJ-45 y videotutorial</td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td>SdA del Ciclo de Grado Superior Automatización y Robótica Industrial para el módulo de INFIN.</td>
+</tr>
+<tr>
+<th>Autoría</th>
+<td>-</td>
+</tr>
+<tr>
+<th>Licencia</th>
+<td><a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license" class="cc cc-by-sa"><span></span>Creative Commons BY-SA 4.0</a></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="http://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p></div><p class="exe-download-package-link"><a href="exe-package:elp">Descargar el fichero .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
